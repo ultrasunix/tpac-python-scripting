@@ -1,0 +1,6 @@
+pythonnet>=3,<4
+numpy
+scipy
+matplotlib
+
+numba>=0.63

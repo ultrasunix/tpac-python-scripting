@@ -1,0 +1,39 @@
+[Root]
+CycleCount=1
+
+[Cycle:0]
+GainDigital=0.000000 dB
+BeamCorrection=0.000000 dB
+Start=0.000000 us
+Range=30.000000 us
+TimeSlot=100000.000000 us
+PointFactor=2
+CompressionType=Decimation
+Rectification=Signed
+Maximum=1
+FilterIndex=1
+GainAnalog=20.000000 dB
+GateCount=0
+
+[Cycle:0\Pulser]
+WedgeDelay=0.000000 us
+CenterDelay=0.000000 us
+Element.count=1
+Element=0
+Delay.count=1;1
+Delay=0.000000 us
+Width.count=1
+Width=0.100000 us
+
+[Cycle:0\Receiver]
+WedgeDelay=0.000000 us
+CenterDelay=0.000000 us
+Element.count=1
+Element=0
+Focusing=Standard
+Delay.count=1;1
+Delay=0.000000 us
+Gain.count=1
+Gain=0.000000 dB
+FocalTimeOfFlight.count=1
+FocalTimeOfFlight=0.000000 us
